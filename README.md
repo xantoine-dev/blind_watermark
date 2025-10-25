@@ -125,6 +125,8 @@ bwm1 = WaterMark(password_wm=1, password_img=1)
 bwm1.extract(filename='output/embedded.png', wm_shape=(128, 128), out_wm_name='output/extracted.png', )
 ```
 
+> **Note:** When calling `extract`, you must specify the `wm_shape` parameter as the exact dimensions (height, width) of your watermark image (e.g., `(128, 128)`). Without this parameter, the extracted watermark may be incorrect or fail.
+
 
 |attack method|image after attack|extracted watermark|
 |--|--|--|
